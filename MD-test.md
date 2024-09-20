@@ -20,6 +20,10 @@ result:
 
 ### Sentence case.
 
+- - - - -
+
 Markup:
 
 ## This _is_ <mark>some</mark> <sup>formatting<sup>
+
+`## This _is_ <mark>some</mark> <sup>formatting<sup>`
