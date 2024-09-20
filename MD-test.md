@@ -4,21 +4,23 @@ This shows some UTF and punctuation filtering for fragment identifiers…
 
 ## What's in a fragment?
 
-result:
+result: ✅ 
 
 ### & plus some áíé (+ěščřž) test:
 
-result: (leading -plus weird)
+result: 🤷 (leading -plus weird)
 
 ### (parens opening; parens closing)…
 
-result: 
+result: ✅ 
 
 ### ( only bad spacing makes fugly fragments… )
 
-result:
+result: 🤷 
 
 ### Sentence case.
+
+👍 
 
 - - - - -
 
@@ -27,3 +29,5 @@ Markup:
 ## This _is_ <mark>some</mark> <sup>formatting<sup>
 
 `## This _is_ <mark>some</mark> <sup>formatting<sup>`
+
+💟 
