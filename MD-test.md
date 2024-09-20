@@ -10,6 +10,12 @@ result:
 
 result: (leading -plus weird)
 
-### (parens opening; parens closing)
+### (parens opening; parens closing)…
 
 result: 
+
+### ( only bad spacing makes fugly fragments… )
+
+result:
+
+### Sentence case.
