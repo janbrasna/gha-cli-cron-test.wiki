@@ -8,4 +8,8 @@ result:
 
 ### & plus some áíé (+ěščřž) test:
 
-result:
+result: (leading -plus weird)
+
+### (parens opening; parens closing)
+
+result: 
