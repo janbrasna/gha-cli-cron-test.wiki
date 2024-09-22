@@ -6,7 +6,7 @@ This shows some UTF and punctuation filtering for fragment identifiers…
 
 result: ✅ 
 
-### & plus some áíé (+ěščřž) test:
+### & plus some áÆØíé (+ěšŁÊčřž) test:
 
 result: 🤷 (leading -plus weird)
 
